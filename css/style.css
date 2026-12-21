@@ -1,0 +1,325 @@
+/* =====================================
+   PENGATURAN DASAR
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #263445;
+}
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar-custom {
+    background: #315ff4;
+    min-height: 65px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+    font-size: 19px;
+}
+
+.brand-icon {
+    background: white;
+    color: #315ff4;
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-right: 7px;
+    font-weight: bold;
+}
+
+.navbar-custom .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    margin-left: 12px;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: white;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   JUDUL HALAMAN
+===================================== */
+
+.page-heading h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.page-heading p {
+    color: #778294;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   KARTU STATISTIK
+===================================== */
+
+.stat-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 105px;
+    border: 1px solid #e8ebf1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.stat-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+.stat-icon.blue {
+    background: #e8efff;
+    color: #315ff4;
+}
+
+.stat-icon.green {
+    background: #e4f7ed;
+    color: #159957;
+}
+
+.stat-icon.orange {
+    background: #fff1df;
+    color: #e58b20;
+}
+
+.stat-card p {
+    color: #7a8494;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.stat-card h3 {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0;
+    color: #263445;
+}
+
+
+/* =====================================
+   INFORMASI PETA
+===================================== */
+
+.info-card,
+.filter-card,
+.map-card {
+    background: white;
+    border: 1px solid #e5e9f0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.info-card {
+    padding: 20px;
+}
+
+.info-card h5 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.info-card p {
+    color: #606b7b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   PANEL FILTER
+===================================== */
+
+.filter-card {
+    padding: 20px;
+}
+
+.filter-heading {
+    margin-bottom: 18px;
+}
+
+.filter-heading h5 {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.filter-heading p {
+    font-size: 13px;
+    color: #8490a0;
+    margin-bottom: 0;
+}
+
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #465367;
+}
+
+.form-control,
+.form-select {
+    min-height: 43px;
+    font-size: 13px;
+    border-color: #dce1e9;
+    border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #315ff4;
+    box-shadow: 0 0 0 3px rgba(49, 95, 244, 0.1);
+}
+
+.btn-reset {
+    min-height: 43px;
+    background: #eef2ff;
+    color: #315ff4;
+    border: 1px solid #dce5ff;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btn-reset:hover {
+    background: #315ff4;
+    color: white;
+}
+
+
+/* =====================================
+   PETA
+===================================== */
+
+.map-card {
+    overflow: hidden;
+}
+
+.map-header {
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e8ebf1;
+}
+
+.map-header h5 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.map-header p {
+    color: #8490a0;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.map-status {
+    color: #159957;
+    font-size: 12px;
+    font-weight: bold;
+    background: #e8f8ef;
+    padding: 7px 11px;
+    border-radius: 20px;
+}
+
+.status-dot {
+    display: inline-block;
+    height: 7px;
+    width: 7px;
+    background: #159957;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+#map {
+    width: 100%;
+    height: 570px;
+    z-index: 1;
+}
+
+.map-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 18px;
+    border-top: 1px solid #e8ebf1;
+    color: #8791a0;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   POPUP LEAFLET
+===================================== */
+
+.leaflet-popup-content {
+    min-width: 220px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.popup-title {
+    color: #315ff4;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .page-heading h2 {
+        font-size: 20px;
+    }
+
+    .navbar-brand {
+        font-size: 15px;
+    }
+
+    #map {
+        height: 450px;
+    }
+
+    .map-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .map-footer {
+        flex-direction: column;
+    }
+
+}

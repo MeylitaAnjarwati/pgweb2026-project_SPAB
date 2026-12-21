@@ -1,0 +1,1095 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* =========================================
+   1. DESIGN SYSTEM
+========================================= */
+
+:root {
+    --navy: #1d3553;
+    --navy-deep: #14283f;
+    --navy-soft: #2c4968;
+    --ivory: #f7f7f2;
+    --white: #ffffff;
+    --sage: #a8c3b5;
+    --sage-soft: #eaf1ec;
+    --gold: #c8a875;
+    --text: #25364a;
+    --muted: #788596;
+    --border: #e5e9e7;
+    --shadow: 0 12px 35px rgba(29, 53, 83, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+
+.spab-navbar {
+    min-height: 82px;
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid rgba(29, 53, 83, 0.08);
+    box-shadow: 0 3px 18px rgba(29, 53, 83, 0.035);
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1440px;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.spab-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--navy) !important;
+}
+
+.brand-mark {
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    background: var(--navy);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-text strong {
+    font-size: 17px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.brand-text small {
+    margin-top: 5px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #84909d;
+    font-weight: 700;
+}
+
+.spab-navbar .navbar-nav {
+    gap: 12px;
+}
+
+.spab-navbar .nav-link {
+    color: #6d7886;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 11px 15px !important;
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+.spab-navbar .nav-link:hover,
+.spab-navbar .nav-link.active {
+    color: var(--navy);
+    background: #f0f3f1;
+}
+
+.spab-navbar .nav-link.active {
+    font-weight: 700;
+}
+
+.spab-navbar .nav-link.nav-cta {
+    color: white;
+    background: var(--navy);
+    padding: 12px 20px !important;
+    margin-left: 8px;
+}
+
+.spab-navbar .nav-link.nav-cta:hover {
+    background: var(--navy-soft);
+    color: white;
+}
+
+.spab-navbar .navbar-toggler {
+    border: 1px solid var(--border);
+    box-shadow: none;
+}
+
+
+/* =========================================
+   3. MAIN LAYOUT
+========================================= */
+
+.map-page {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 5% 85px;
+}
+
+
+/* =========================================
+   4. HEADER / INTRO
+========================================= */
+
+.map-intro {
+    position: relative;
+    min-height: 280px;
+    padding: 48px 55px;
+    border-radius: 22px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(168, 195, 181, 0.18),
+            transparent 28%
+        ),
+        linear-gradient(120deg, #172c45, #294967);
+    color: white;
+    box-shadow: 0 18px 45px rgba(29, 53, 83, 0.13);
+}
+
+.intro-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #b7d1c2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    margin-bottom: 20px;
+}
+
+.eyebrow-line {
+    width: 28px;
+    height: 1px;
+    background: var(--sage);
+}
+
+.map-intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(29px, 3.4vw, 43px);
+    line-height: 1.2;
+    font-weight: 600;
+    margin: 0 0 17px;
+    max-width: 720px;
+}
+
+.map-intro h1 span {
+    display: block;
+    color: #c5d8ce;
+}
+
+.intro-description {
+    max-width: 600px;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.intro-location {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #e1ebe5;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.intro-location i {
+    color: var(--sage);
+    font-size: 14px;
+}
+
+.intro-decoration {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 240px;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(210, 228, 218, 0.18);
+}
+
+.intro-decoration > i {
+    font-size: 150px;
+    position: relative;
+    z-index: 1;
+}
+
+.decoration-circle {
+    position: absolute;
+    border: 1px solid rgba(210, 228, 218, 0.2);
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 190px;
+    height: 190px;
+}
+
+.circle-two {
+    width: 235px;
+    height: 235px;
+}
+
+.decoration-caption {
+    position: absolute;
+    bottom: 3px;
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+
+/* =========================================
+   5. SECTION KICKER
+========================================= */
+
+.section-kicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #7b8b83;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.kicker-line {
+    width: 45px;
+    height: 1px;
+    background: #b9c9bf;
+}
+
+
+/* =========================================
+   6. STATISTICS
+========================================= */
+
+.statistics-section {
+    margin-top: 42px;
+}
+
+.statistics-section > .section-kicker {
+    margin-bottom: 17px;
+}
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    position: relative;
+    min-height: 175px;
+    padding: 23px 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 35px rgba(29, 53, 83, 0.09);
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.stat-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: #eaf0f6;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.stat-icon.sage {
+    background: var(--sage-soft);
+    color: #5e8a73;
+}
+
+.stat-icon.gold {
+    background: #f6f0e5;
+    color: #ae8b53;
+}
+
+.stat-index {
+    color: #b6c0c8;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.stat-label {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 3px;
+}
+
+.stat-value {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.stat-note {
+    margin-top: 5px;
+    color: #a0a9b0;
+    font-size: 10px;
+}
+
+
+/* =========================================
+   7. MAP EXPLORER HEADING
+========================================= */
+
+.exploration-section {
+    margin-top: 55px;
+}
+
+.exploration-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.exploration-heading h2 {
+    margin: 11px 0 7px;
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.exploration-heading p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.8;
+}
+
+.map-live-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 15px;
+    border: 1px solid #dce9df;
+    background: #edf4ef;
+    color: #547b63;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.live-dot,
+.status-indicator {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #6ca27b;
+    display: inline-block;
+    box-shadow: 0 0 0 4px rgba(108, 162, 123, 0.12);
+}
+
+
+/* =========================================
+   8. SEARCH AND FILTER PANEL
+========================================= */
+
+.search-panel {
+    padding: 24px 27px 26px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+.search-panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.search-heading-icon {
+    width: 39px;
+    height: 39px;
+    border-radius: 11px;
+    background: #edf1f5;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.search-panel-heading h3 {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 4px;
+}
+
+.search-panel-heading p {
+    color: #929da7;
+    font-size: 10px;
+    margin: 0;
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr 1fr 110px;
+    gap: 15px;
+    align-items: end;
+}
+
+.filter-field label {
+    display: block;
+    color: #536274;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.filter-field .form-control,
+.filter-field .form-select {
+    height: 46px;
+    border: 1px solid #e1e6e5;
+    border-radius: 9px;
+    background-color: #fbfcfb;
+    color: var(--text);
+    font-size: 11px;
+    box-shadow: none;
+    transition: 0.2s ease;
+}
+
+.filter-field .form-control:focus,
+.filter-field .form-select:focus {
+    border-color: #8cae9a;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(140, 174, 154, 0.14);
+}
+
+.filter-field .form-control::placeholder {
+    color: #a5afb7;
+}
+
+.input-with-icon {
+    position: relative;
+}
+
+.input-with-icon > i {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: #8b9b91;
+    font-size: 13px;
+    z-index: 2;
+}
+
+.input-with-icon .form-control {
+    padding-left: 38px;
+}
+
+.filter-action {
+    display: flex;
+}
+
+.btn-reset {
+    width: 100%;
+    height: 46px;
+    border: 1px solid #dce4e0;
+    border-radius: 9px;
+    background: #f1f5f2;
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.btn-reset:hover {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: white;
+}
+
+.btn-reset i {
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   9. MAP PANEL
+========================================= */
+
+.map-panel {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 14px 40px rgba(29, 53, 83, 0.075);
+}
+
+.map-panel-header {
+    min-height: 82px;
+    padding: 17px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    border-bottom: 1px solid #edf0ed;
+}
+
+.map-title-group {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.map-title-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--navy);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+.map-title-group h3 {
+    margin: 0 0 5px;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.map-title-group p {
+    margin: 0;
+    color: #8b969f;
+    font-size: 10px;
+}
+
+.map-coordinate-label {
+    color: #87958d;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.map-coordinate-label i {
+    margin-right: 5px;
+    color: #779b83;
+}
+
+
+/* PENTING: ID MAP TIDAK BOLEH DIUBAH */
+
+#map {
+    width: 100%;
+    height: 620px;
+    min-height: 420px;
+    background: #e9eeeb;
+    z-index: 1;
+}
+
+.map-panel-footer {
+    min-height: 51px;
+    padding: 12px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #fff;
+    border-top: 1px solid #edf0ed;
+}
+
+.map-source,
+.map-data-status {
+    color: #84918b;
+    font-size: 10px;
+}
+
+.map-source i {
+    color: #779b83;
+    margin-right: 5px;
+}
+
+.map-data-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   10. LEAFLET CONTROLS
+========================================= */
+
+.leaflet-container {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.leaflet-control-zoom a,
+.leaflet-control-layers,
+.leaflet-control-fullscreen a,
+.leaflet-bar a,
+.leaflet-control-locate a {
+    border-color: #e1e7e3 !important;
+    color: var(--navy) !important;
+}
+
+.leaflet-control-zoom,
+.leaflet-control-layers,
+.leaflet-control-scale-line,
+.leaflet-control-minimap {
+    border: 1px solid rgba(29, 53, 83, 0.1) !important;
+    border-radius: 9px !important;
+    box-shadow: 0 3px 13px rgba(29, 53, 83, 0.12) !important;
+}
+
+.leaflet-control-zoom a {
+    background: white !important;
+}
+
+.leaflet-control-zoom a:hover,
+.leaflet-bar a:hover {
+    background: #edf3ef !important;
+}
+
+.leaflet-control-layers {
+    background: rgba(255, 255, 255, 0.96) !important;
+    border-radius: 10px !important;
+}
+
+.leaflet-control-layers-expanded {
+    padding: 11px 13px !important;
+    color: #435367;
+    font-size: 11px;
+}
+
+.leaflet-control-scale-line {
+    background: rgba(255, 255, 255, 0.9) !important;
+    color: var(--navy) !important;
+    border: 1px solid #9ba9a1 !important;
+    font-size: 9px;
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 12px;
+    box-shadow: 0 7px 25px rgba(29, 53, 83, 0.16);
+}
+
+.leaflet-popup-content {
+    margin: 15px 17px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.leaflet-popup-content .popup-title {
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.leaflet-popup-content hr {
+    border-color: #e7ece8;
+    opacity: 1;
+}
+
+.leaflet-popup-content b {
+    color: #506174;
+}
+
+.leaflet-popup-tip {
+    box-shadow: 0 3px 8px rgba(29, 53, 83, 0.08);
+}
+
+
+/* =========================================
+   11. MAP NOTE
+========================================= */
+
+.map-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 17px;
+    padding: 17px 20px;
+    border: 1px solid #e1e9e2;
+    border-radius: 12px;
+    background: #f0f4f0;
+}
+
+.note-icon {
+    color: #648873;
+    font-size: 17px;
+    margin-top: 1px;
+}
+
+.map-note p {
+    color: #718078;
+    font-size: 10px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.map-note strong {
+    color: var(--navy);
+}
+
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+.spab-footer {
+    background: var(--navy-deep);
+    color: white;
+    padding: 42px 5% 18px;
+}
+
+.footer-inner {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    padding-bottom: 30px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    max-width: 390px;
+}
+
+.footer-brand-mark {
+    width: 39px;
+    height: 39px;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #b9d1c3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.footer-brand strong {
+    font-size: 13px;
+}
+
+.footer-brand p {
+    margin: 9px 0 0;
+    color: #b4c0cb;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.footer-location {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footer-location span {
+    color: #a8c3b5;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.footer-location strong {
+    font-size: 12px;
+}
+
+.footer-location p {
+    margin: 0;
+    color: #b4c0cb;
+    font-size: 10px;
+}
+
+.footer-bottom {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #aab8c5;
+    font-size: 9px;
+}
+
+
+/* =========================================
+   13. RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .map-page {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .intro-decoration {
+        right: 3%;
+        opacity: 0.7;
+    }
+
+    .filter-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-field {
+        grid-column: span 2;
+    }
+
+    .filter-action {
+        grid-column: span 2;
+    }
+
+    .btn-reset {
+        width: 100%;
+    }
+
+    #map {
+        height: 540px;
+    }
+}
+
+
+/* =========================================
+   14. RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .spab-navbar {
+        min-height: 70px;
+    }
+
+    .nav-container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .spab-navbar .navbar-nav {
+        align-items: stretch !important;
+        padding: 12px 0 16px;
+        gap: 4px;
+    }
+
+    .spab-navbar .nav-link.nav-cta {
+        margin: 5px 0 0;
+        text-align: center;
+    }
+
+    .map-page {
+        padding: 22px 16px 55px;
+    }
+
+    .map-intro {
+        min-height: 290px;
+        padding: 32px 25px;
+        border-radius: 17px;
+    }
+
+    .map-intro h1 {
+        font-size: 30px;
+    }
+
+    .intro-description {
+        font-size: 11px;
+    }
+
+    .intro-decoration {
+        right: -65px;
+        opacity: 0.35;
+    }
+
+    .intro-decoration > i {
+        font-size: 110px;
+    }
+
+    .statistics-section {
+        margin-top: 32px;
+    }
+
+    .statistics-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        min-height: 145px;
+        padding: 18px 20px;
+    }
+
+    .stat-top {
+        margin-bottom: 10px;
+    }
+
+    .stat-value {
+        font-size: 30px;
+    }
+
+    .exploration-section {
+        margin-top: 38px;
+    }
+
+    .exploration-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .exploration-heading h2 {
+        font-size: 25px;
+    }
+
+    .search-panel {
+        padding: 19px 17px;
+    }
+
+    .filter-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .search-field,
+    .filter-action {
+        grid-column: auto;
+    }
+
+    .map-panel-header {
+        padding: 15px;
+    }
+
+    .map-coordinate-label {
+        display: none;
+    }
+
+    .map-title-group h3 {
+        font-size: 12px;
+    }
+
+    .map-title-group p {
+        font-size: 9px;
+    }
+
+    #map {
+        height: 470px;
+        min-height: 390px;
+    }
+
+    .map-panel-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 13px 15px;
+    }
+
+    .map-note {
+        padding: 14px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
+
+/* =========================================
+   15. SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .map-intro h1 {
+        font-size: 26px;
+    }
+
+    .map-intro {
+        padding: 28px 20px;
+    }
+
+    .brand-text strong {
+        font-size: 15px;
+    }
+
+    #map {
+        height: 420px;
+    }
+}

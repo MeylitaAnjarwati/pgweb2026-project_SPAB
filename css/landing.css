@@ -1,0 +1,884 @@
+/* =========================================
+   1. PENGATURAN DASAR
+========================================= */
+
+:root {
+    --navy: #183653;
+    --navy-dark: #102a43;
+    --blue: #315f85;
+    --blue-light: #eaf1f6;
+    --green: #668b77;
+    --orange: #d58a55;
+    --text: #26394b;
+    --muted: #788797;
+    --background: #f7f8f6;
+    --white: #ffffff;
+    --border: #e6e9e7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--background);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+
+.navbar-custom {
+    background: rgba(255, 255, 255, 0.96);
+    min-height: 78px;
+    border-bottom: 1px solid rgba(230, 233, 231, 0.8);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+}
+
+.navbar-custom .nav-link {
+    color: #647386;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 12px !important;
+    transition: 0.2s ease;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: var(--navy);
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero-section {
+    padding: 88px 0 115px;
+    background:
+        radial-gradient(
+            circle at 90% 15%,
+            rgba(218, 230, 221, 0.55),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #f8faf8 0%,
+            #f0f4f2 100%
+        );
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgba(49, 95, 133, 0.08);
+    border-radius: 50%;
+    top: -260px;
+    left: -180px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: #e8f0eb;
+    color: #52735f;
+    border-radius: 30px;
+    padding: 9px 15px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 25px;
+}
+
+.label-dot {
+    width: 7px;
+    height: 7px;
+    background: var(--green);
+    border-radius: 50%;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 61px);
+    line-height: 1.16;
+    font-weight: 700;
+    color: var(--navy-dark);
+    letter-spacing: -1.3px;
+    margin-bottom: 23px;
+}
+
+.hero-content h1 span {
+    color: var(--green);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 510px;
+    color: #758394;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-bottom: 29px;
+}
+
+.btn-primary-custom {
+    background: var(--navy);
+    color: white;
+    border-radius: 7px;
+    padding: 14px 23px;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.25s ease;
+}
+
+.btn-primary-custom:hover {
+    background: var(--navy-dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline-custom {
+    color: var(--navy);
+    border: 1px solid #cbd6dc;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 7px;
+    padding: 14px 23px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.btn-outline-custom:hover {
+    background: white;
+    border-color: var(--navy);
+    color: var(--navy);
+}
+
+.hero-location {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #84919d;
+    font-size: 12px;
+}
+
+.hero-location i {
+    color: var(--orange);
+    font-size: 15px;
+}
+
+
+/* =========================================
+   4. HERO VISUAL
+========================================= */
+
+.hero-visual {
+    position: relative;
+    min-height: 470px;
+    padding: 12px 15px 35px 20px;
+}
+
+.hero-photo {
+    width: 86%;
+    height: 345px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-left: auto;
+    box-shadow: 0 20px 50px rgba(28, 52, 70, 0.17);
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(16, 42, 67, 0.78),
+        transparent 65%
+    );
+}
+
+.photo-caption {
+    position: absolute;
+    left: 23px;
+    bottom: 23px;
+    color: white;
+}
+
+.photo-caption span {
+    display: block;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+    opacity: 0.85;
+}
+
+.photo-caption strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+
+/* KARTU PETA */
+
+.map-preview-card {
+    position: absolute;
+    width: 290px;
+    left: 0;
+    bottom: 0;
+    background: white;
+    border-radius: 13px;
+    padding: 17px;
+    box-shadow: 0 15px 40px rgba(24, 54, 83, 0.17);
+    z-index: 3;
+    border: 1px solid #e8ece8;
+}
+
+.preview-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.preview-eyebrow {
+    display: block;
+    font-size: 8px;
+    color: #87949d;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.preview-header h6 {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--navy);
+    margin: 0;
+}
+
+.preview-icon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--blue);
+    background: var(--blue-light);
+    border-radius: 8px;
+}
+
+.mini-map {
+    height: 155px;
+    margin-top: 12px;
+    background: linear-gradient(
+        135deg,
+        #edf4ee,
+        #f6f5e9
+    );
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* GAMBAR PETA PNG */
+.mini-map .peta-spab-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    padding: 5px;
+}
+
+.map-label {
+    position: absolute;
+    bottom: 9px;
+    left: 9px;
+    padding: 5px 8px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 5px;
+    color: var(--navy);
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.map-label i {
+    color: var(--orange);
+    margin-right: 3px;
+}
+
+.preview-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 11px;
+    font-size: 8px;
+    color: #84919d;
+}
+
+.legend-dot {
+    width: 7px;
+    height: 7px;
+    background: #c65d42;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 4px;
+}
+
+.floating-note {
+    position: absolute;
+    right: -5px;
+    bottom: 70px;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 12px 16px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(24, 54, 83, 0.13);
+}
+
+.floating-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e8f1eb;
+    color: var(--green);
+    font-size: 18px;
+}
+
+.floating-note strong {
+    display: block;
+    color: var(--navy);
+    font-size: 12px;
+}
+
+.floating-note small {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+
+/* =========================================
+   5. STATISTIK
+========================================= */
+
+.statistics-section {
+    position: relative;
+    z-index: 5;
+    margin-top: -48px;
+}
+
+.statistics-panel {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    box-shadow: 0 12px 35px rgba(30, 55, 75, 0.07);
+    overflow: hidden;
+}
+
+.stat-item {
+    min-height: 125px;
+    padding: 25px 28px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    border-right: 1px solid var(--border);
+}
+
+.col-md-4:last-child .stat-item {
+    border-right: none;
+}
+
+.stat-icon {
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf0f6;
+    color: var(--blue);
+    font-size: 21px;
+}
+
+.stat-icon.green {
+    background: #eaf2ec;
+    color: var(--green);
+}
+
+.stat-icon.orange {
+    background: #fbefe6;
+    color: var(--orange);
+}
+
+.stat-item span {
+    color: #8995a0;
+    display: block;
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.stat-item h3 {
+    color: var(--navy);
+    font-size: 27px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.statistics-note {
+    border-top: 1px solid var(--border);
+    padding: 11px 25px;
+    color: #8a969f;
+    font-size: 10px;
+}
+
+.statistics-note i {
+    color: var(--blue);
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   6. SECTION HEADING
+========================================= */
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    color: var(--navy-dark);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(29px, 4vw, 39px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =========================================
+   7. ABOUT SECTION
+========================================= */
+
+.about-section {
+    padding: 110px 0 100px;
+}
+
+.about-visual {
+    position: relative;
+    padding: 0 15px 30px 0;
+}
+
+.about-image {
+    height: 370px;
+    overflow: hidden;
+    border-radius: 13px;
+    box-shadow: 0 15px 40px rgba(24, 54, 83, 0.12);
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-image-caption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: white;
+    border: 1px solid var(--border);
+    padding: 15px 18px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(24, 54, 83, 0.1);
+}
+
+.about-image-caption > i {
+    font-size: 24px;
+    color: var(--green);
+}
+
+.about-image-caption strong {
+    display: block;
+    color: var(--navy);
+    font-size: 11px;
+}
+
+.about-image-caption span {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    margin-top: 3px;
+}
+
+.about-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: var(--navy-dark);
+    line-height: 1.35;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #778797;
+    font-size: 13px;
+    line-height: 1.95;
+    margin-bottom: 15px;
+}
+
+.about-points {
+    display: grid;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.about-points div {
+    color: #526678;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.about-points i {
+    color: var(--green);
+    margin-right: 8px;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    border-bottom: 1px solid #b9c9d3;
+    padding-bottom: 6px;
+}
+
+.text-link:hover {
+    color: var(--navy-dark);
+}
+
+
+/* =========================================
+   8. FEATURES SECTION
+========================================= */
+
+.features-section {
+    padding: 100px 0;
+    background: #eef3f0;
+}
+
+.feature-card {
+    height: 100%;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e6ece8;
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(24, 54, 83, 0.08);
+}
+
+.feature-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.feature-icon.green {
+    background: #eaf2ec;
+    color: var(--green);
+}
+
+.feature-icon.orange {
+    background: #fbefe6;
+    color: var(--orange);
+}
+
+.feature-card h5 {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    min-height: 72px;
+    color: #7d8b98;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.feature-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.feature-card a:hover {
+    color: var(--navy-dark);
+}
+
+
+/* =========================================
+   9. RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        padding: 65px 0 95px;
+    }
+
+    .hero-visual {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-location {
+        justify-content: center;
+    }
+
+    .stat-item {
+        padding: 22px 15px;
+    }
+
+    .about-section {
+        padding: 80px 0;
+    }
+}
+
+
+/* =========================================
+   10. RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .navbar-custom {
+        min-height: 68px;
+    }
+
+    .navbar-custom .navbar-nav {
+        padding: 15px 0;
+        align-items: stretch !important;
+    }
+
+    .navbar-custom .nav-link {
+        padding: 10px 0 !important;
+    }
+
+    .hero-section {
+        padding: 55px 0 85px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-visual {
+        min-height: 390px;
+        padding: 0 5px 25px;
+    }
+
+    .hero-photo {
+        width: 90%;
+        height: 285px;
+    }
+
+    .map-preview-card {
+        width: 235px;
+        padding: 12px;
+    }
+
+    .mini-map {
+        height: 125px;
+    }
+
+    .floating-note {
+        right: 0;
+        bottom: 55px;
+        padding: 9px 11px;
+    }
+
+    .statistics-section {
+        margin-top: -35px;
+    }
+
+    .stat-item {
+        min-height: 100px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 18px 25px;
+    }
+
+    .col-md-4:last-child .stat-item {
+        border-bottom: none;
+    }
+
+    .statistics-note {
+        line-height: 1.6;
+    }
+
+    .about-section {
+        padding: 75px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .about-image {
+        height: 290px;
+    }
+
+    .about-content h3 {
+        font-size: 25px;
+    }
+
+    .features-section {
+        padding: 75px 0;
+    }
+
+    .feature-card p {
+        min-height: auto;
+    }
+}
+
+
+/* =========================================
+   11. RESPONSIVE SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-visual {
+        min-height: 355px;
+    }
+
+    .hero-photo {
+        height: 255px;
+    }
+
+    .map-preview-card {
+        width: 210px;
+    }
+
+    .floating-note {
+        right: -2px;
+        bottom: 42px;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        padding: 12px 15px;
+        font-size: 11px;
+    }
+}
